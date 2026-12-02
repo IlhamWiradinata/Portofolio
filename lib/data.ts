@@ -2,8 +2,8 @@
 
 export const profile = {
   name: "Moch TBG Ilham Ramdhan Wiradinata",
-  shortName: "Wiratech Solutions",
-  initials: "W.S",
+  shortName: "Ilham wiradinata",
+  initials: "IW",
   title: "Fullstack Software Developer · Quality Control · EXIM & Logistics",
   tagline:
     "Freelance software developer yang membangun aplikasi sesuai kebutuhan klien, berpengalaman dengan Flutter, Java, PHP, C++, dan teknologi lainnya, dari analisis hingga aplikasi siap digunakan.",

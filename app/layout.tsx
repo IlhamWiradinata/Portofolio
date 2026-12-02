@@ -16,7 +16,7 @@ const body = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Wiratech Solutions — Portofolio Ilham Wiradinata",
+  title: "Portofolio Ilham Wiradinata",
   description:
     "Portofolio Ilham Wiradinata, lulusan S1 Teknik Informatika dengan keahlian Laravel dan MySQL, serta pengalaman quality control, EXIM, dan logistik.",
 };
